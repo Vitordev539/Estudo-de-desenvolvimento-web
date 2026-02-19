@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <Head><title>Formulário incrementado HTML</title></Head>
+
+    <body>
+        <form>
+            <label for="nome">Nome: </label>
+            <input type="text"  name="nome"required minlenght="3">
+            <br>
+            <label for="email">Email: </label>
+            <input type="email" name="email" requiered>
+            <br>
+
+            <label for="tel">Telefone: </label>
+            <input type="tel" name="telefone" required>
+            <br>
+
+            <label for="nascimento">Data de nascimento: </label>
+            <input type="date" name="nascimento" required>
+            <br>    
+
+            <label for="mensagem">Mensagem: </label>
+            <textarea name="mensagem" cols="30" rowns="4"></textarea>
+            <br>
+            <input type="submit" value="Enviar">
+
+        </form>
+    </body>
+</html>
