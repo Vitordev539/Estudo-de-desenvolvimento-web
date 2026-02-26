@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        @font-face {
+            font-family: "Oswald";
+            src: url("Oswald-VariableFont_wght.woff2") format("woff2");
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        #container {
+            font-family: "Oswald";
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Usando web fontes</h1>
+    <p id="container">
+        O CSS3 introduziu a possibilidade de usar fontes personalizadas em nossas páginas web, conhecidas como web
+        fonts. Com as web fonts, podemos incorporar fontes que não estão instaladas no dispositivo do usuário,
+        proporcionando uma experiência visual mais rica e personalizada. Para usar uma web font, precisamos primeiro
+        definir a fonte usando a regra @font-face, especificando a URL da fonte e seu formato. Em seguida, podemos
+        aplicar a fonte personalizada aos elementos HTML usando a propriedade font-family. As web fonts são amplamente
+        suportadas pelos navegadores modernos e permitem que os designers criem layouts mais criativos e únicos para
+        seus sites.
+    </p>
+
+
+</body>
+
+
+</html>
